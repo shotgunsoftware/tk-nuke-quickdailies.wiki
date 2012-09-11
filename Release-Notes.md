@@ -1,5 +1,12 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.2
+Extended the template format. Customizable names in Shotgun.
+
+* The way versions are named in shotgun can now be customized via a template. 
+* Previously, version numbers were not used with this app, only the concept of iterations. Now version numbers can be used in the templates, but are optional.
+* The UI has been tweaked so that it displays the full shotgun version name, as it will be appear, and it is no longer editable.
+
 # v0.1.1
 Fixed a minor bug in the post-hook execution.
 
