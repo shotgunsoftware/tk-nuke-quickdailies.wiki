@@ -1,6 +1,6 @@
-This Tank App adds a custom node to Nuke. The node is called Tank Quick 
+This Shotgun App adds a custom node to Nuke. The node is called Shotgun Quick 
 dailies and lets you quickly send stuff to review. You can create a 
-Quick Dailies Node via the Tank Node Menu:
+Quick Dailies Node via the Shotgun Node Menu:
 
 <center>
 ![Snapshot](images/node.png) 
