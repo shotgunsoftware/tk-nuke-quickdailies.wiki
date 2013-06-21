@@ -1,6 +1,4 @@
-This Shotgun App adds a custom node to Nuke. The node is called Shotgun Quick 
-dailies and lets you quickly send stuff to review. You can create a 
-Quick Dailies Node via the Shotgun Node Menu:
+This Shotgun App adds a custom node to Nuke. The node is called Quick dailies and lets you quickly send stuff to review. You can create a Quick Dailies Node via the Shotgun Node Menu:
 
 <center>
 ![Snapshot](images/node.png) 
