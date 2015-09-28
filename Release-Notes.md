@@ -1,5 +1,17 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+**2015-Sep-28**
+
+Moves the Quicktime generation settings into a hook
+
+*Details:*
+
+- Allows studios to easily override the default output settings. Also adds handling for the knob name change in Nuke 9.0 from `codec` to `meta_codec`.
+- Added setting to upload the movie to Shotgun. This allows reviewing the quickdaily in the Shotgun web player. *Note, this is false by default to maintain backwards compatibility*.
+- Updated default settings for Nuke 9+ on linux. Nuke 9 removed ffmpeg as a `file_type` and replaced it with mov64. This handles that case and sets the codec to jpeg in that case to match the behavior on Mac and Windows.
+
+
 # v0.1.8
 Name is no longer a required key in templates
 
@@ -30,6 +42,8 @@ Fixed a minor bug in the post-hook execution.
 
 # v0.1.0
 Initial Release to the Tank App Store.
+
+
 
 
 
