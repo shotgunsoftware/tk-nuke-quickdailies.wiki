@@ -1,4 +1,4 @@
-This Shotgun App adds a custom node to Nuke. The node is called Quick dailies and lets you quickly send stuff to review. You can create a Quick Dailies Node via the Shotgun Node Menu:
+This Shotgun App adds a custom node to Nuke. The node is called Quick Dailies and lets you quickly send stuff to review. You can create a Quick Dailies Node via the Shotgun Node Menu:
 
 <center>
 ![Snapshot](images/node.png) 
@@ -18,14 +18,14 @@ If you click on the node, the following, very simple UI appears:
 </center>
 
 Clicking the button will launch a dialog asking you for comments and to type in a name.
-The name is auto populated with the current work file name if this is available:
+The name is auto-populated with the current work file name if this is available:
 
 <center>
 ![Snapshot](images/dialog.png) 
 </center>
 
-Once you click ok, the App will generate a quicktime with a slate and burnins and 
-create a corresponding version in Shotgun. 
+Once you click "ok", the App will generate a Quicktime with a slate and burn-ins and 
+create a corresponding Version in Shotgun. 
 
 <center>
 ![Snapshot](images/slate.png)
