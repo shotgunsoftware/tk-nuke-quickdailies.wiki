@@ -1,5 +1,10 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.1
+**2016-May-12**
+
+Fix an issue where bad quality QuickTimes gets generated in Nuke 9
+
 # v0.3.0
 Adds support for context changes.
 
@@ -50,6 +55,8 @@ Fixed a minor bug in the post-hook execution.
 
 # v0.1.0
 Initial Release to the Tank App Store.
+
+
 
 
 
