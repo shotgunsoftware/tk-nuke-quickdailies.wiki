@@ -1,5 +1,14 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.4
+**2016-Oct-07**
+
+Accounts for changes in the Write node's .mov encoding settings in 10.0v2+
+
+*Details:*
+
+With the 10.0v2 release, Nuke's dependency on the Quicktime desktop application was removed. As a result, if Quicktime is not installed, the settings for the Write node when outputting the .mov file type have changed.
+
 # v0.3.3
 **2016-Aug-15**
 
